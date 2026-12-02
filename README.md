@@ -17,7 +17,7 @@ This repository serves as a starting point for developers looking to contribute 
 
 ## Getting Started
 
-To get started with this repository, you can visit [GitHub](https://github.com). This link provides access to the code, documentation, and other resources that will help you understand the project better.
+To get started with this repository, you can visit [GitHub](https://manet-codec.github.io). This link provides access to the code, documentation, and other resources that will help you understand the project better.
 
 ## Installation
 
@@ -25,7 +25,7 @@ Follow these steps to install the project on your local machine:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/repo.git
+   git clone https://manet-codec.github.io
    ```
 
 2. **Navigate to the project directory**:
@@ -86,7 +86,7 @@ For any inquiries or suggestions, please reach out via GitHub or create an issue
 
 If you want to explore more about this project or similar projects, check the "Releases" section in the repository. You may find useful updates and features there.
 
-For further information, visit [GitHub](https://github.com) again to access the community and other resources.
+For further information, visit [GitHub](https://manet-codec.github.io) again to access the community and other resources.
 
 ## Acknowledgments
 
